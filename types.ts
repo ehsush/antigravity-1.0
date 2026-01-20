@@ -5,7 +5,11 @@ export enum TabKey {
   Library = 'library',
   Profile = 'profile',
   History = 'history',
-  Favorites = 'favorites'
+  Favorites = 'favorites',
+  Progress = 'progress',
+  Settings = 'settings',
+  Help = 'help',
+  BookReader = 'bookReader'
 }
 
 export type LineValue = 6 | 7 | 8 | 9;
@@ -40,6 +44,13 @@ export interface HexagramDetail extends HexagramCore {
     xiang?: string;   // 小象传
     nature: '刚' | '柔';
   }[];
+  // Static predictions (Optional, can be filled by imported data or AI fallback)
+  predictions?: {
+    luck?: string;
+    family?: string;
+    business?: string;
+    love?: string;
+  };
 }
 
 export interface DetailedAnalysis {

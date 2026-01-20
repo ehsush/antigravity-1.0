@@ -103,7 +103,13 @@ export const getFullHexagramData = (id: number): HexagramDetail => {
                 { position: 4, name: "九四", text: "或跃在渊，无咎。", xiang: "或跃在渊，进无咎也。", nature: "刚" },
                 { position: 5, name: "九五", text: "飞龙在天，利见大人。", xiang: "飞龙在天，大人造也。", nature: "刚" },
                 { position: 6, name: "上九", text: "亢龙，有悔。", xiang: "亢龙有悔，盈不可久也。", nature: "刚" }
-            ]
+            ],
+            predictions: {
+                luck: "大吉大利，万事如意，但阳气已达顶点，盛极必衰。",
+                family: "繁昌兴隆，须小心口舌之争。",
+                business: "十分顺利，有发展向上的大好机会。",
+                love: "阳盛阴衰，但刚柔可相济，形成美满结果。"
+            }
         };
     }
 
@@ -120,7 +126,13 @@ export const getFullHexagramData = (id: number): HexagramDetail => {
                 { position: 4, name: "六四", text: "括囊，无咎无誉。", xiang: "括囊无咎，慎不害也。", nature: "柔" },
                 { position: 5, name: "六五", text: "黄裳，元吉。", xiang: "黄裳元吉，文在中也。", nature: "柔" },
                 { position: 6, name: "上六", text: "龙战于野，其血玄黄。", xiang: "龙战于野，其道穷也。", nature: "柔" }
-            ]
+            ],
+            predictions: {
+                luck: "诸事不宜急进，以静制动为佳。",
+                family: "家庭和睦，母仪天下之象。",
+                business: "宜跟随大企业或有经验者之后。",
+                love: "柔顺者吉，过于强势则凶。"
+            }
         };
     }
 
@@ -137,6 +149,12 @@ export const getFullHexagramData = (id: number): HexagramDetail => {
         ...core,
         fullJudgment: `${core.name}：${core.judgment}`,
         image: `（象曰：此处为${core.name}卦大象传占位符）`,
-        lines
+        lines,
+        predictions: {
+            luck: "平。",
+            family: "平。",
+            business: "平。",
+            love: "平。"
+        }
     };
 };

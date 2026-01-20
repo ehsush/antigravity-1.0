@@ -45,8 +45,8 @@ const Profile: React.FC<ProfileProps> = ({ onNavigate }) => {
                     };
                     input.click();
                 }} />
-                <OptionItem icon="settings" title="系统设置" />
-                <OptionItem icon="help" title="关于与帮助" />
+                <OptionItem icon="settings" title="系统设置" onClick={() => onNavigate(TabKey.Settings as any)} />
+                <OptionItem icon="help" title="关于与帮助" onClick={() => onNavigate(TabKey.Help as any)} />
             </div>
         </div>
     );

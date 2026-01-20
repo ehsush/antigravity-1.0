@@ -13,6 +13,10 @@ import { getHexagramByBinary } from './utils/iching';
 import { GlobalProvider, useGlobal } from './context/GlobalContext';
 import History from './pages/History';
 import Favorites from './pages/Favorites';
+import Progress from './pages/Progress';
+import Settings from './pages/Settings';
+import Help from './pages/Help';
+import BookReader from './pages/BookReader';
 import { DivinationRecord } from './types';
 
 const App: React.FC = () => {
@@ -133,6 +137,8 @@ const App: React.FC = () => {
           onSelectHexagram={(id) => handleNavigateToLibrary({ hexagramId: id })}
           onBack={() => handleTabChange(TabKey.Profile)}
         />;
+      case TabKey.Progress:
+        return <Progress onBack={() => handleTabChange(TabKey.Home)} />;
       default:
         return <Home onNavigate={handleTabChange} onNavigateToLibrary={handleNavigateToLibrary} />;
     }
